@@ -1,1 +1,2 @@
-Wow, this is a footer.
+Copyright @Multy Xu
+Contact: multyxu@gmail.com

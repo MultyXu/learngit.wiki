@@ -15,4 +15,9 @@ public class Hello{
     }
 }
 ```
+---
+一个Java源码只能定义一个`public`类型的class，并且class名称和文件名要完全一致；
 
+使用`javac`可以将`.java`源码编译成`.class`字节码；
+
+使用java可以运行一个已编译的`Java`程序，参数是类名。
